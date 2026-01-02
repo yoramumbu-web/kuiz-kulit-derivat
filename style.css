@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    background: white;
+    padding: 25px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+}
+
+#start {
+    text-align: center;
+}
+
+#start input {
+    padding: 8px;
+    width: 70%;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#options label {
+    display: block;
+    margin: 6px 0;
+}
+
+#animation {
+    font-size: 60px;
+    text-align: center;
+    height: 70px;
+}
+
+/* Animasi */
+.clap {
+    animation: clap 0.5s infinite alternate;
+}
+@keyframes clap {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+.sad {
+    animation: sad 0.5s infinite alternate;
+}
+@keyframes sad {
+    from { transform: translateX(0); }
+    to { transform: translateX(10px); }
+}
+
+#ranking {
+    margin-top: 30px;
+}
+
+#rankList li {
+    background: #eaeaea;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+}

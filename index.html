@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kuis kulit dan derivat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>KUIS ANATOMI VETERINER</h1>
+    <p class="subtitle">Materi: Kulit dan Derivatnya</p>
+
+    <!-- START -->
+    <div id="start">
+        <input type="text" id="playerName" placeholder="Masukkan nama peserta">
+        <button onclick="startQuiz()">Mulai Kuis</button>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quiz" style="display:none;">
+        <div class="info">
+            <span id="timer">Waktu: 20</span>
+            <span id="score">Skor: 0</span>
+        </div>
+
+        <h2 id="question"></h2>
+        <div id="options"></div>
+
+        <button onclick="submitAnswer()">Jawab</button>
+
+        <p id="feedback"></p>
+        <div id="animation"></div>
+    </div>
+
+    <!-- RANKING -->
+    <div id="ranking">
+        <h2>🏆 Ranking Peserta</h2>
+        <ol id="rankList"></ol>
+    </div>
+
+</div>
+
+<footer>
+    Dibuat oleh <b>Yoram Umbu</b>
+</footer>
+
+<!-- SUARA -->
+<audio id="soundTrue">
+    <source src="data:audio/wav;base64,UklGRlAAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAA==" type="audio/wav">
+</audio>
+
+<audio id="soundFalse">
+    <source src="data:audio/wav;base64,UklGRlAAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAA==" type="audio/wav">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
